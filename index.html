@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Merry Christmas Awantika 🎄</title>
+
+    <style>
+        
+       html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Comic Sans MS', cursive;
+
+    background-image: url("https://i.pinimg.com/736x/2d/07/6a/2d076ac91b2ef4447ab75d1da6e2a90c.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            color: #d63031;
+            font-size: 48px;
+        }
+
+        h2 {
+            color: #2d3436;
+            margin-top: 10px;
+        }
+
+        p {
+            font-size: 20px;
+            margin-top: 15px;
+        }
+
+        button {
+            margin: 10px;
+            padding: 12px 20px;
+            font-size: 16px;
+            background: #d63031;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #b71c1c;
+        }
+
+        .emoji {
+            font-size: 40px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body onload="playMusic()">
+
+    <div class="card">
+        <h1>🎄 Merry Christmas 🎄</h1>
+        <h2>Awantika ❤️</h2>
+
+        <p>
+            Wishing you joy, love, warmth,<br>
+            and lots of cute cats this Christmas! 🐱🎅
+        </p>
+
+        <div class="emoji">🎁 ❄️ 🐱 🎅 🎄</div>
+
+        <!-- Buttons -->
+        <button onclick="playMusic()">▶ Play</button>
+        <button onclick="pauseMusic()">⏸ Pause</button>
+    </div>
+
+    <!-- Christmas Song -->
+    <audio id="song">
+        <source src="Wham-Last-Christmas.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function playMusic() {
+            let song = document.getElementById("song");
+            song.play().catch(() => {
+                console.log("Autoplay blocked. Click button to play.");
+            });
+        }
+
+        function pauseMusic() {
+            let song = document.getElementById("song");
+            song.pause();
+        }
+    </script>
+
+</body>
+</html>
